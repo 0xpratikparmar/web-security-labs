@@ -1,0 +1,13 @@
+{
+  "name": "scopeguard-web-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node start.mjs",
+    "test": "node --test test/assessment.test.mjs"
+  }
+}
